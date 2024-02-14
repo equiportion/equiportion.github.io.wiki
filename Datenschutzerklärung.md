@@ -1,4 +1,4 @@
-EquiPortion erhebt keine Nutzerdaten.
+Wir als EquiPortion-Team erheben keine Nutzerdaten.
 
 Sämtliche versandte und empfangenen Daten werden auf dem vom Nutzer angegebenen Matrix-Homeserver gespeichert. Informationen zum Datenschutz erhalten Sie bei Betreiber ihres Matrix-Homeservers.
 
